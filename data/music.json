@@ -22,9 +22,9 @@
       },
       "volumes": 0,
       "eps": 0,
-      "collection_total": 262,
+      "collection_total": 263,
       "score": 7.7,
-      "rank": 2574,
+      "rank": 2572,
       "tags": [
         {
           "name": "OP",
@@ -43,19 +43,19 @@
           "count": 28
         },
         {
-          "name": "OST",
-          "count": 14
-        },
-        {
           "name": "日本",
           "count": 14
         },
         {
-          "name": "anime",
-          "count": 11
+          "name": "OST",
+          "count": 14
         },
         {
           "name": "single",
+          "count": 11
+        },
+        {
+          "name": "anime",
           "count": 11
         },
         {
