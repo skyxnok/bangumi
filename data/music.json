@@ -22,9 +22,9 @@
       },
       "volumes": 0,
       "eps": 0,
-      "collection_total": 265,
+      "collection_total": 266,
       "score": 7.7,
-      "rank": 2610,
+      "rank": 2611,
       "tags": [
         {
           "name": "OP",
@@ -51,19 +51,19 @@
           "count": 14
         },
         {
-          "name": "anime",
-          "count": 11
-        },
-        {
           "name": "single",
           "count": 11
         },
         {
-          "name": "插入歌",
-          "count": 10
+          "name": "anime",
+          "count": 11
         },
         {
           "name": "单曲",
+          "count": 10
+        },
+        {
+          "name": "插入歌",
           "count": 10
         }
       ]
