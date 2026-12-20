@@ -92,7 +92,7 @@
       },
       "volumes": 0,
       "eps": 1,
-      "collection_total": 12944,
+      "collection_total": 12943,
       "score": 6.7,
       "rank": 4220,
       "tags": [
@@ -102,7 +102,7 @@
         },
         {
           "name": "剧场版",
-          "count": 896
+          "count": 895
         },
         {
           "name": "WHITEFOX",
@@ -114,7 +114,7 @@
         },
         {
           "name": "轻小说改",
-          "count": 745
+          "count": 744
         },
         {
           "name": "奇幻",
@@ -122,7 +122,7 @@
         },
         {
           "name": "2019",
-          "count": 582
+          "count": 581
         },
         {
           "name": "Re:ゼロから始める異世界生活",
@@ -162,7 +162,7 @@
       },
       "volumes": 0,
       "eps": 8,
-      "collection_total": 14680,
+      "collection_total": 14681,
       "score": 7.2,
       "rank": 1949,
       "tags": [
@@ -302,7 +302,7 @@
       },
       "volumes": 0,
       "eps": 25,
-      "collection_total": 52744,
+      "collection_total": 52746,
       "score": 7.5,
       "rank": 1010,
       "tags": [
@@ -442,7 +442,7 @@
       },
       "volumes": 0,
       "eps": 1,
-      "collection_total": 14809,
+      "collection_total": 14808,
       "score": 6.9,
       "rank": 3072,
       "tags": [
@@ -460,7 +460,7 @@
         },
         {
           "name": "轻小说改",
-          "count": 842
+          "count": 841
         },
         {
           "name": "Re:从零开始异世界生活",
@@ -472,7 +472,7 @@
         },
         {
           "name": "2018",
-          "count": 522
+          "count": 521
         },
         {
           "name": "轻改",
@@ -652,7 +652,7 @@
       },
       "volumes": 0,
       "eps": 24,
-      "collection_total": 39027,
+      "collection_total": 39028,
       "score": 7.1,
       "rank": 2266,
       "tags": [
@@ -792,49 +792,49 @@
       },
       "volumes": 0,
       "eps": 0,
-      "collection_total": 2176,
+      "collection_total": 2181,
       "score": 8,
       "rank": 689,
       "tags": [
         {
           "name": "MAPPA",
-          "count": 101
+          "count": 104
         },
         {
           "name": "TV",
-          "count": 85
-        },
-        {
-          "name": "漫画改",
-          "count": 75
+          "count": 87
         },
         {
           "name": "战斗",
-          "count": 74
+          "count": 77
+        },
+        {
+          "name": "漫画改",
+          "count": 77
         },
         {
           "name": "奇幻",
-          "count": 52
-        },
-        {
-          "name": "日本",
-          "count": 36
+          "count": 55
         },
         {
           "name": "热血",
-          "count": 36
+          "count": 39
+        },
+        {
+          "name": "日本",
+          "count": 37
         },
         {
           "name": "漫改",
-          "count": 30
+          "count": 31
         },
         {
           "name": "2027",
-          "count": 29
+          "count": 31
         },
         {
-          "name": "未定档",
-          "count": 22
+          "name": "少年向",
+          "count": 24
         }
       ]
     }
@@ -862,13 +862,13 @@
       },
       "volumes": 0,
       "eps": 12,
-      "collection_total": 20191,
+      "collection_total": 20193,
       "score": 7.9,
       "rank": 318,
       "tags": [
         {
           "name": "MAPPA",
-          "count": 1825
+          "count": 1826
         },
         {
           "name": "战斗",
@@ -876,11 +876,11 @@
         },
         {
           "name": "漫画改",
-          "count": 1308
+          "count": 1307
         },
         {
           "name": "2026年1月",
-          "count": 1256
+          "count": 1257
         },
         {
           "name": "奇幻",
@@ -896,7 +896,7 @@
         },
         {
           "name": "咒术回战",
-          "count": 698
+          "count": 699
         },
         {
           "name": "2026",
@@ -904,7 +904,7 @@
         },
         {
           "name": "漫改",
-          "count": 547
+          "count": 548
         }
       ]
     }
@@ -932,7 +932,7 @@
       },
       "volumes": 0,
       "eps": 1,
-      "collection_total": 6970,
+      "collection_total": 6972,
       "score": 7.1,
       "rank": 2081,
       "tags": [
@@ -1072,7 +1072,7 @@
       },
       "volumes": 0,
       "eps": 1,
-      "collection_total": 4423,
+      "collection_total": 4424,
       "score": 6.6,
       "rank": 4725,
       "tags": [
@@ -1142,7 +1142,7 @@
       },
       "volumes": 0,
       "eps": 11,
-      "collection_total": 23658,
+      "collection_total": 23659,
       "score": 6.6,
       "rank": 4664,
       "tags": [
@@ -1422,7 +1422,7 @@
       },
       "volumes": 0,
       "eps": 7,
-      "collection_total": 24123,
+      "collection_total": 24124,
       "score": 7.3,
       "rank": 1438,
       "tags": [
@@ -1492,7 +1492,7 @@
       },
       "volumes": 0,
       "eps": 2,
-      "collection_total": 1599,
+      "collection_total": 1600,
       "score": 6.7,
       "rank": 4109,
       "tags": [
@@ -1562,7 +1562,7 @@
       },
       "volumes": 0,
       "eps": 26,
-      "collection_total": 46940,
+      "collection_total": 46941,
       "score": 7.3,
       "rank": 1568,
       "tags": [
@@ -1702,7 +1702,7 @@
       },
       "volumes": 0,
       "eps": 1,
-      "collection_total": 5102,
+      "collection_total": 5103,
       "score": 5.8,
       "rank": 8752,
       "tags": [
@@ -2054,7 +2054,7 @@
       },
       "volumes": 0,
       "eps": 24,
-      "collection_total": 15536,
+      "collection_total": 15537,
       "score": 6,
       "rank": 7802,
       "tags": [
@@ -2199,7 +2199,7 @@
       },
       "volumes": 0,
       "eps": 12,
-      "collection_total": 11209,
+      "collection_total": 11210,
       "score": 6.4,
       "rank": 6007,
       "tags": [
@@ -2346,7 +2346,7 @@
       },
       "volumes": 0,
       "eps": 366,
-      "collection_total": 14686,
+      "collection_total": 14687,
       "score": 7.3,
       "rank": 1494,
       "tags": [
@@ -2486,7 +2486,7 @@
       },
       "volumes": 0,
       "eps": 10,
-      "collection_total": 39322,
+      "collection_total": 39325,
       "score": 7.5,
       "rank": 1000,
       "tags": [
@@ -2500,15 +2500,15 @@
         },
         {
           "name": "漫画改",
-          "count": 2388
+          "count": 2387
         },
         {
           "name": "2026年1月",
-          "count": 2226
+          "count": 2227
         },
         {
           "name": "公路片",
-          "count": 2140
+          "count": 2141
         },
         {
           "name": "TV",
@@ -2771,7 +2771,7 @@
       },
       "volumes": 0,
       "eps": 1155,
-      "collection_total": 36847,
+      "collection_total": 36849,
       "score": 8.3,
       "rank": 104,
       "tags": [
@@ -2844,7 +2844,7 @@
       },
       "volumes": 0,
       "eps": 11,
-      "collection_total": 58733,
+      "collection_total": 58734,
       "score": 8,
       "rank": 264,
       "tags": [
@@ -2964,7 +2964,7 @@
       },
       "volumes": 0,
       "eps": 12,
-      "collection_total": 21434,
+      "collection_total": 21438,
       "score": 6.8,
       "rank": 3624,
       "tags": [
@@ -2978,11 +2978,11 @@
         },
         {
           "name": "2026年7月",
-          "count": 1252
+          "count": 1253
         },
         {
           "name": "日常",
-          "count": 1099
+          "count": 1100
         },
         {
           "name": "TV",
@@ -2994,7 +2994,7 @@
         },
         {
           "name": "职场",
-          "count": 693
+          "count": 694
         },
         {
           "name": "2026",
