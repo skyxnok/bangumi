@@ -22,7 +22,7 @@
       },
       "volumes": 0,
       "eps": 8,
-      "collection_total": 25889,
+      "collection_total": 25891,
       "score": 7.1,
       "rank": 2088,
       "tags": [
@@ -40,7 +40,7 @@
         },
         {
           "name": "轻小说改",
-          "count": 1361
+          "count": 1360
         },
         {
           "name": "WHITEFOX",
@@ -92,7 +92,7 @@
       },
       "volumes": 0,
       "eps": 1,
-      "collection_total": 12943,
+      "collection_total": 12944,
       "score": 6.7,
       "rank": 4220,
       "tags": [
@@ -162,7 +162,7 @@
       },
       "volumes": 0,
       "eps": 8,
-      "collection_total": 14681,
+      "collection_total": 14691,
       "score": 7.2,
       "rank": 1949,
       "tags": [
@@ -172,7 +172,7 @@
         },
         {
           "name": "2026年7月",
-          "count": 854
+          "count": 853
         },
         {
           "name": "奇幻",
@@ -188,11 +188,11 @@
         },
         {
           "name": "TV",
-          "count": 712
+          "count": 713
         },
         {
           "name": "轻小说改",
-          "count": 639
+          "count": 638
         },
         {
           "name": "冒险",
@@ -204,7 +204,7 @@
         },
         {
           "name": "小说改",
-          "count": 441
+          "count": 442
         }
       ]
     }
@@ -232,7 +232,7 @@
       },
       "volumes": 0,
       "eps": 11,
-      "collection_total": 20486,
+      "collection_total": 20494,
       "score": 7.7,
       "rank": 537,
       "tags": [
@@ -254,11 +254,11 @@
         },
         {
           "name": "WHITEFOX",
-          "count": 1004
+          "count": 1005
         },
         {
           "name": "TV",
-          "count": 951
+          "count": 953
         },
         {
           "name": "轻小说改",
@@ -266,7 +266,7 @@
         },
         {
           "name": "小说改",
-          "count": 660
+          "count": 661
         },
         {
           "name": "冒险",
@@ -302,13 +302,13 @@
       },
       "volumes": 0,
       "eps": 25,
-      "collection_total": 52746,
+      "collection_total": 52755,
       "score": 7.5,
       "rank": 1010,
       "tags": [
         {
           "name": "轻小说改",
-          "count": 4934
+          "count": 4933
         },
         {
           "name": "异世界",
@@ -332,7 +332,7 @@
         },
         {
           "name": "奇幻",
-          "count": 2616
+          "count": 2617
         },
         {
           "name": "TV",
@@ -372,7 +372,7 @@
       },
       "volumes": 0,
       "eps": 13,
-      "collection_total": 37068,
+      "collection_total": 37070,
       "score": 7.4,
       "rank": 1058,
       "tags": [
@@ -382,7 +382,7 @@
         },
         {
           "name": "轻小说改",
-          "count": 3010
+          "count": 3009
         },
         {
           "name": "WHITEFOX",
@@ -442,7 +442,7 @@
       },
       "volumes": 0,
       "eps": 1,
-      "collection_total": 14808,
+      "collection_total": 14807,
       "score": 6.9,
       "rank": 3072,
       "tags": [
@@ -460,7 +460,7 @@
         },
         {
           "name": "轻小说改",
-          "count": 841
+          "count": 840
         },
         {
           "name": "Re:从零开始异世界生活",
@@ -512,7 +512,7 @@
       },
       "volumes": 0,
       "eps": 26,
-      "collection_total": 6536,
+      "collection_total": 6537,
       "score": 7.6,
       "rank": 756,
       "tags": [
@@ -582,7 +582,7 @@
       },
       "volumes": 0,
       "eps": 167,
-      "collection_total": 13489,
+      "collection_total": 13491,
       "score": 7.7,
       "rank": 615,
       "tags": [
@@ -652,7 +652,7 @@
       },
       "volumes": 0,
       "eps": 24,
-      "collection_total": 39028,
+      "collection_total": 39035,
       "score": 7.1,
       "rank": 2266,
       "tags": [
@@ -666,11 +666,11 @@
         },
         {
           "name": "热血",
-          "count": 3385
+          "count": 3386
         },
         {
           "name": "漫画改",
-          "count": 2466
+          "count": 2465
         },
         {
           "name": "2020年10月",
@@ -792,24 +792,24 @@
       },
       "volumes": 0,
       "eps": 0,
-      "collection_total": 2181,
+      "collection_total": 2189,
       "score": 8,
       "rank": 689,
       "tags": [
         {
           "name": "MAPPA",
-          "count": 104
+          "count": 105
         },
         {
           "name": "TV",
           "count": 87
         },
         {
-          "name": "战斗",
+          "name": "漫画改",
           "count": 77
         },
         {
-          "name": "漫画改",
+          "name": "战斗",
           "count": 77
         },
         {
@@ -825,11 +825,11 @@
           "count": 37
         },
         {
-          "name": "漫改",
-          "count": 31
+          "name": "2027",
+          "count": 33
         },
         {
-          "name": "2027",
+          "name": "漫改",
           "count": 31
         },
         {
@@ -862,29 +862,29 @@
       },
       "volumes": 0,
       "eps": 12,
-      "collection_total": 20193,
+      "collection_total": 20200,
       "score": 7.9,
       "rank": 318,
       "tags": [
         {
           "name": "MAPPA",
-          "count": 1826
+          "count": 1828
         },
         {
           "name": "战斗",
-          "count": 1786
+          "count": 1789
         },
         {
           "name": "漫画改",
-          "count": 1307
+          "count": 1309
         },
         {
           "name": "2026年1月",
-          "count": 1257
+          "count": 1258
         },
         {
           "name": "奇幻",
-          "count": 1145
+          "count": 1147
         },
         {
           "name": "TV",
@@ -892,7 +892,7 @@
         },
         {
           "name": "热血",
-          "count": 1094
+          "count": 1096
         },
         {
           "name": "咒术回战",
@@ -904,7 +904,7 @@
         },
         {
           "name": "漫改",
-          "count": 548
+          "count": 549
         }
       ]
     }
@@ -932,7 +932,7 @@
       },
       "volumes": 0,
       "eps": 1,
-      "collection_total": 6972,
+      "collection_total": 6974,
       "score": 7.1,
       "rank": 2081,
       "tags": [
@@ -1142,7 +1142,7 @@
       },
       "volumes": 0,
       "eps": 11,
-      "collection_total": 23659,
+      "collection_total": 23666,
       "score": 6.6,
       "rank": 4664,
       "tags": [
@@ -1160,11 +1160,11 @@
         },
         {
           "name": "2023年4月",
-          "count": 1503
+          "count": 1504
         },
         {
           "name": "漫画改",
-          "count": 1471
+          "count": 1470
         },
         {
           "name": "鬼灭之刃",
@@ -1212,7 +1212,7 @@
       },
       "volumes": 0,
       "eps": 11,
-      "collection_total": 27714,
+      "collection_total": 27719,
       "score": 7.3,
       "rank": 1465,
       "tags": [
@@ -1230,7 +1230,7 @@
         },
         {
           "name": "漫画改",
-          "count": 1766
+          "count": 1765
         },
         {
           "name": "鬼灭之刃",
@@ -1282,7 +1282,7 @@
       },
       "volumes": 0,
       "eps": 1,
-      "collection_total": 3842,
+      "collection_total": 3843,
       "score": 6.7,
       "rank": 4300,
       "tags": [
@@ -1352,7 +1352,7 @@
       },
       "volumes": 0,
       "eps": 1,
-      "collection_total": 4090,
+      "collection_total": 4091,
       "score": 6.7,
       "rank": 4052,
       "tags": [
@@ -1393,7 +1393,7 @@
           "count": 65
         },
         {
-          "name": "漫改",
+          "name": "奇幻",
           "count": 42
         }
       ]
@@ -1422,7 +1422,7 @@
       },
       "volumes": 0,
       "eps": 7,
-      "collection_total": 24124,
+      "collection_total": 24131,
       "score": 7.3,
       "rank": 1438,
       "tags": [
@@ -1440,7 +1440,7 @@
         },
         {
           "name": "漫画改",
-          "count": 1299
+          "count": 1298
         },
         {
           "name": "2021年10月",
@@ -1492,7 +1492,7 @@
       },
       "volumes": 0,
       "eps": 2,
-      "collection_total": 1600,
+      "collection_total": 1601,
       "score": 6.7,
       "rank": 4109,
       "tags": [
@@ -1517,11 +1517,11 @@
           "count": 38
         },
         {
-          "name": "ufotable",
+          "name": "奇幻",
           "count": 31
         },
         {
-          "name": "奇幻",
+          "name": "ufotable",
           "count": 31
         },
         {
@@ -1562,7 +1562,7 @@
       },
       "volumes": 0,
       "eps": 26,
-      "collection_total": 46941,
+      "collection_total": 46951,
       "score": 7.3,
       "rank": 1568,
       "tags": [
@@ -1596,7 +1596,7 @@
         },
         {
           "name": "漫画改",
-          "count": 2059
+          "count": 2058
         },
         {
           "name": "JUMP",
@@ -1632,7 +1632,7 @@
       },
       "volumes": 0,
       "eps": 1,
-      "collection_total": 2154,
+      "collection_total": 2156,
       "score": 4.9,
       "rank": 10038,
       "tags": [
@@ -1772,7 +1772,7 @@
       },
       "volumes": 0,
       "eps": 24,
-      "collection_total": 8934,
+      "collection_total": 8936,
       "score": 6.3,
       "rank": 6506,
       "tags": [
@@ -1790,7 +1790,7 @@
         },
         {
           "name": "轻小说改",
-          "count": 409
+          "count": 408
         },
         {
           "name": "TV",
@@ -1842,7 +1842,7 @@
       },
       "volumes": 0,
       "eps": 3,
-      "collection_total": 4061,
+      "collection_total": 4062,
       "score": 5.9,
       "rank": 8198,
       "tags": [
@@ -1912,7 +1912,7 @@
       },
       "volumes": 0,
       "eps": 12,
-      "collection_total": 16493,
+      "collection_total": 16494,
       "score": 6.1,
       "rank": 7715,
       "tags": [
@@ -1926,7 +1926,7 @@
         },
         {
           "name": "轻小说改",
-          "count": 1040
+          "count": 1039
         },
         {
           "name": "奇幻",
@@ -2054,7 +2054,7 @@
       },
       "volumes": 0,
       "eps": 24,
-      "collection_total": 15537,
+      "collection_total": 15540,
       "score": 6,
       "rank": 7802,
       "tags": [
@@ -2126,7 +2126,7 @@
       },
       "volumes": 0,
       "eps": 12,
-      "collection_total": 8145,
+      "collection_total": 8147,
       "score": 6.4,
       "rank": 6136,
       "tags": [
@@ -2199,7 +2199,7 @@
       },
       "volumes": 0,
       "eps": 12,
-      "collection_total": 11210,
+      "collection_total": 11212,
       "score": 6.4,
       "rank": 6007,
       "tags": [
@@ -2213,7 +2213,7 @@
         },
         {
           "name": "轻小说改",
-          "count": 709
+          "count": 708
         },
         {
           "name": "正太",
@@ -2271,7 +2271,7 @@
       },
       "volumes": 0,
       "eps": 13,
-      "collection_total": 38982,
+      "collection_total": 38991,
       "score": 7.3,
       "rank": 1567,
       "tags": [
@@ -2281,7 +2281,7 @@
         },
         {
           "name": "轻小说改",
-          "count": 3173
+          "count": 3172
         },
         {
           "name": "无职转生",
@@ -2346,7 +2346,7 @@
       },
       "volumes": 0,
       "eps": 366,
-      "collection_total": 14687,
+      "collection_total": 14688,
       "score": 7.3,
       "rank": 1494,
       "tags": [
@@ -2416,7 +2416,7 @@
       },
       "volumes": 0,
       "eps": 26,
-      "collection_total": 3918,
+      "collection_total": 3921,
       "score": 4.9,
       "rank": 10073,
       "tags": [
@@ -2430,7 +2430,7 @@
         },
         {
           "name": "TV",
-          "count": 166
+          "count": 167
         },
         {
           "name": "漫画改",
@@ -2450,7 +2450,7 @@
         },
         {
           "name": "2026",
-          "count": 109
+          "count": 110
         },
         {
           "name": "穿越",
@@ -2486,13 +2486,13 @@
       },
       "volumes": 0,
       "eps": 10,
-      "collection_total": 39325,
+      "collection_total": 39336,
       "score": 7.5,
       "rank": 1000,
       "tags": [
         {
           "name": "奇幻",
-          "count": 2735
+          "count": 2736
         },
         {
           "name": "MADHouse",
@@ -2556,7 +2556,7 @@
       },
       "volumes": 0,
       "eps": 11,
-      "collection_total": 3570,
+      "collection_total": 3572,
       "score": 6.8,
       "rank": 3381,
       "tags": [
@@ -2631,7 +2631,7 @@
       },
       "volumes": 0,
       "eps": 12,
-      "collection_total": 19664,
+      "collection_total": 19665,
       "score": 6.1,
       "rank": 7556,
       "tags": [
@@ -2641,7 +2641,7 @@
         },
         {
           "name": "轻小说改",
-          "count": 1341
+          "count": 1340
         },
         {
           "name": "2021年1月",
@@ -2701,7 +2701,7 @@
       },
       "volumes": 0,
       "eps": 24,
-      "collection_total": 33174,
+      "collection_total": 33176,
       "score": 6.7,
       "rank": 4412,
       "tags": [
@@ -2711,7 +2711,7 @@
         },
         {
           "name": "轻小说改",
-          "count": 2913
+          "count": 2912
         },
         {
           "name": "穿越",
@@ -2771,7 +2771,7 @@
       },
       "volumes": 0,
       "eps": 1155,
-      "collection_total": 36849,
+      "collection_total": 36850,
       "score": 8.3,
       "rank": 104,
       "tags": [
@@ -2844,7 +2844,7 @@
       },
       "volumes": 0,
       "eps": 11,
-      "collection_total": 58734,
+      "collection_total": 58744,
       "score": 8,
       "rank": 264,
       "tags": [
@@ -2854,7 +2854,7 @@
         },
         {
           "name": "轻小说改",
-          "count": 5470
+          "count": 5469
         },
         {
           "name": "后宫",
@@ -2964,17 +2964,17 @@
       },
       "volumes": 0,
       "eps": 12,
-      "collection_total": 21438,
+      "collection_total": 21449,
       "score": 6.8,
       "rank": 3624,
       "tags": [
         {
           "name": "恋爱",
-          "count": 1815
+          "count": 1816
         },
         {
           "name": "漫画改",
-          "count": 1284
+          "count": 1285
         },
         {
           "name": "2026年7月",
@@ -2982,7 +2982,7 @@
         },
         {
           "name": "日常",
-          "count": 1100
+          "count": 1101
         },
         {
           "name": "TV",
@@ -2994,7 +2994,7 @@
         },
         {
           "name": "职场",
-          "count": 694
+          "count": 695
         },
         {
           "name": "2026",
