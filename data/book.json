@@ -27,7 +27,7 @@
       "url": "https://book.douban.com/subject/1054917/",
       "volumes": 0,
       "eps": 0,
-      "collection_total": 46932,
+      "collection_total": 46938,
       "score": 8.4,
       "rank": 0,
       "tags": []
@@ -62,7 +62,7 @@
       "url": "https://book.douban.com/subject/11524204/",
       "volumes": 0,
       "eps": 0,
-      "collection_total": 116391,
+      "collection_total": 116394,
       "score": 9.3,
       "rank": 0,
       "tags": []
@@ -97,7 +97,7 @@
       "url": "https://book.douban.com/subject/7163250/",
       "volumes": 0,
       "eps": 0,
-      "collection_total": 37502,
+      "collection_total": 37501,
       "score": 9.2,
       "rank": 0,
       "tags": []
@@ -132,7 +132,7 @@
       "url": "https://book.douban.com/subject/1322455/",
       "volumes": 0,
       "eps": 0,
-      "collection_total": 57685,
+      "collection_total": 57688,
       "score": 8.5,
       "rank": 0,
       "tags": []
@@ -200,7 +200,7 @@
       "url": "https://book.douban.com/subject/27141102/",
       "volumes": 0,
       "eps": 0,
-      "collection_total": 12762,
+      "collection_total": 12763,
       "score": 9.2,
       "rank": 0,
       "tags": []
@@ -267,7 +267,7 @@
       "url": "https://book.douban.com/subject/36727318/",
       "volumes": 0,
       "eps": 0,
-      "collection_total": 9409,
+      "collection_total": 9413,
       "score": 6.7,
       "rank": 0,
       "tags": []
@@ -301,7 +301,7 @@
       "url": "https://book.douban.com/subject/20441957/",
       "volumes": 0,
       "eps": 0,
-      "collection_total": 92557,
+      "collection_total": 92563,
       "score": 8.5,
       "rank": 0,
       "tags": []
@@ -370,7 +370,7 @@
       "url": "https://book.douban.com/subject/4913064/",
       "volumes": 0,
       "eps": 0,
-      "collection_total": 933317,
+      "collection_total": 933347,
       "score": 9.4,
       "rank": 0,
       "tags": []
@@ -433,7 +433,7 @@
       },
       "volumes": 0,
       "eps": 0,
-      "collection_total": 2006,
+      "collection_total": 2010,
       "score": 7.9,
       "rank": 821,
       "tags": [
@@ -447,7 +447,7 @@
         },
         {
           "name": "青春",
-          "count": 147
+          "count": 148
         },
         {
           "name": "日本",
