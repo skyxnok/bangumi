@@ -28,7 +28,7 @@
       "tags": [
         {
           "name": "OP",
-          "count": 62
+          "count": 63
         },
         {
           "name": "动画",
@@ -36,11 +36,11 @@
         },
         {
           "name": "2026",
-          "count": 31
+          "count": 32
         },
         {
           "name": "尼古喵喵",
-          "count": 30
+          "count": 31
         },
         {
           "name": "OST",
@@ -51,19 +51,19 @@
           "count": 14
         },
         {
-          "name": "anime",
-          "count": 11
-        },
-        {
           "name": "single",
           "count": 11
         },
         {
-          "name": "插入歌",
-          "count": 10
+          "name": "anime",
+          "count": 11
         },
         {
           "name": "单曲",
+          "count": 10
+        },
+        {
+          "name": "插入歌",
           "count": 10
         }
       ]
